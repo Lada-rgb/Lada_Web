@@ -1,0 +1,33 @@
+#main-title { 
+    color: blue; 
+} 
+ 
+h2 { 
+    color: rgb(26, 175, 0)
+} 
+  
+p { 
+    color: gray;
+} 
+
+ .D { 
+    color: rgb(107, 198, 16); 
+    font-style: italic;
+ }
+
+.about-me { 
+    color: red; 
+    font-size: 14px;
+} 
+
+.hobby { 
+    color: blueviolet;
+}
+  
+.school { 
+    font-size: 20px;
+} 
+ 
+.my-future {
+     color: red;
+}

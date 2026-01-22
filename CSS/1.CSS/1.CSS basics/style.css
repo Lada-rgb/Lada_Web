@@ -1,0 +1,104 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+} 
+html,body { 
+    height: 100%; 
+    width: 100%; 
+    background-color: rgb(239, 239, 239);
+} 
+ 
+.nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: rgb(35, 0, 116); 
+    padding: 15px 30px;
+} 
+.nav > h1 { 
+    color: rgb(255, 255, 255); 
+    font-size: 38px; 
+} 
+.menu { 
+    display: flex; 
+    list-style: none; 
+    gap: 20px;
+}  
+.menu a { 
+    color: rgb(255, 255, 255); 
+    text-decoration: none; 
+    padding: 10px 15px; 
+    transition: background-color 0.5s; 
+    border-radius: 5px;  
+} 
+.menu a:hover { 
+    background-color: rgb(57, 37, 143);
+}
+.info { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    flex-direction: column; 
+    height: 400px; 
+    background: linear-gradient(135deg,rgb(55, 0, 195),rgb(178, 71, 255)); 
+    color: white; 
+} 
+.info h1 { 
+    font-size: 48px; 
+    margin-bottom: 28px;
+} 
+.info p { 
+    font-size: 20px;
+} 
+.block { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    flex-direction: space-between; 
+}
+.block-css { 
+    background-color: rgb(129, 79, 255); 
+    color: white; 
+    width: 500px; 
+    margin: 50px auto; 
+    padding: 30px; 
+    border-radius: 20px; 
+    box-shadow: 0px 0px 40px rgb(111, 1, 255); 
+    text-align: center; 
+    height: 200px;     
+} 
+.block-html { 
+    background-color: rgb(129, 79, 255); 
+    color: white; 
+    width: 500px; 
+    margin: 50px auto; 
+    padding: 30px; 
+    border-radius: 20px; 
+    box-shadow: 0px 0px 40px rgb(111, 1, 255); 
+    text-align: center; 
+    height: 200px;
+} 
+.block-disign { 
+    background-color: rgb(129, 79, 255); 
+    color: white; 
+    width: 500px; 
+    margin: 50px auto; 
+    padding: 30px; 
+    border-radius: 20px; 
+    box-shadow: 0px 0px 40px rgb(111, 1, 255); 
+    text-align: center; 
+    height: 200px;
+} 
+.block p { 
+    margin: 16px;
+} 
+footer { 
+    background-color: rgb(57, 37, 143); 
+    color: white; 
+    display: flex; 
+    justify-content: center;  
+    align-items: end; 
+    height: 50px; 
+    padding: 16px;
+}

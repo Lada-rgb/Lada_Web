@@ -1,0 +1,25 @@
+#mainTitle { 
+    color: rgb(0, 162, 0); 
+    font-size: 36;
+} 
+ 
+h2 { 
+    color: blueviolet;
+} 
+ 
+p { 
+    color: darkmagenta; 
+    font-size: 14px;
+} 
+.hight-light {  
+    color: red; 
+    font-size: bold;
+
+} 
+
+.author {  
+    color: darkgray; 
+    font-size: 12px; 
+    font-style: italic;
+    
+}

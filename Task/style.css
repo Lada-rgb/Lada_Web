@@ -1,0 +1,65 @@
+* { 
+    margin: 0px; 
+    padding: 0px; 
+    block-size: border-box;
+} 
+html,body { 
+    height: 100%; 
+    width: 100%;  
+    background-color: rgb(202, 202, 202);
+} 
+.card { 
+    background-color: rgb(232, 232, 232); 
+    width: 500px; 
+    margin: 50px auto; 
+    padding: 30px; 
+    border-radius: 20px; 
+    box-shadow: 0px 0px 40px rgb(0, 0, 0); 
+}  
+.position{ 
+    font-size: 18px; 
+    text-align: center; 
+    font-weight: bold; 
+    color: red; 
+    margin-bottom: 20px; 
+} 
+.desc { 
+    font-size: 14px; 
+    text-align: center;  
+    line-height: 1.6; 
+    color: black;  
+    padding-bottom: 20px; 
+    color: grey
+} 
+.contacts { 
+    font-size: 14px; 
+    text-align: center; 
+    font-style: italic; 
+    color: dodgerblue; 
+    margin-bottom: 20px;
+} 
+h1{ 
+    font-size: 40px; 
+    text-align: center;  
+    color: rgb(38, 48, 61); 
+    margin-bottom: 20px; 
+    
+} 
+.block-skills{ 
+    font-size: 20px; 
+    text-align: left; 
+    margin-bottom: 20px; 
+    padding: 20px; 
+    background-color:rgb(202, 202, 202); 
+    border-radius: 20px;
+} 
+.my_skills{ 
+    font-size: 25px; 
+    text-align: left; 
+    padding-bottom: 20px ; 
+    color: rgb(38, 48, 61); 
+    font-weight: bold;
+} 
+.skills{ 
+    margin-left: 60px;
+}
